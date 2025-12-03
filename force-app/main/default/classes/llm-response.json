@@ -1,0 +1,90 @@
+{
+  "timestamp": "20251202_001725",
+  "lead_name": "Rachel Martinez",
+  "http_response": {
+    "status_code": 200,
+    "headers": {
+      "Content-Length": "5561",
+      "Content-Type": "application/json",
+      "apim-request-id": "eed3f615-96fc-482c-ad90-118b6e233b5c",
+      "skip-error-remapping": "true",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "x-content-type-options": "nosniff",
+      "x-ms-region": "East US",
+      "x-ratelimit-limit-tokens": "-1",
+      "x-ratelimit-remaining-tokens": "-1",
+      "x-ratelimit-reset-tokens": "0",
+      "azureai-requested-tier": "default",
+      "azureai-processed-tier": "default",
+      "x-request-id": "18e06064-0ddb-4877-9323-dc1a6099488f",
+      "Date": "Mon, 01 Dec 2025 18:47:25 GMT"
+    },
+    "body": {
+      "id": "resp_0c986b466606a03800692de2b3718c8197ae5ec6ba835099e0",
+      "object": "response",
+      "created_at": 1764614835,
+      "status": "completed",
+      "background": false,
+      "content_filters": null,
+      "error": null,
+      "incomplete_details": null,
+      "instructions": null,
+      "max_output_tokens": 2000,
+      "max_tool_calls": null,
+      "model": "gpt-4o",
+      "output": [
+        {
+          "id": "msg_0c986b466606a03800692de2b48738819780b3ccaa2ea09b93",
+          "type": "message",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "annotations": [],
+              "logprobs": [],
+              "text": "**PRIORITY: HIGH**\n\n---\n\n**SCORE BAND:**  \nLead Score: 62 -> Band: High (conversion: 37%, lift: +65%)\n\n---\n\n**METRIC SUMMARY:**  \n- [+] Strong referral source - source: Referral (lift: +39%)  \n- [+] Recent engagement - recency: 32 days (lift: +41%)  \n- [+] Budget aligns with high-performing range - budget_range: $50K - $100K (lift: +28%)  \n- [+] Attended webinar - webinar_attended: True (lift: +27%)  \n- [+] Decision timeline indicates urgency - decision_timeline: This Quarter (lift: +22%)  \n- [+] Business need aligns with ESG/Sustainability - business_need: ESG/Sustainability (lift: +21%)  \n- [+] No opt-out flags - do_not_email: False (lift: +9%), do_not_call: False (lift: +9%)  \n- [-] Demo not requested - demo_requested: False (lift: -25%)  \n- [-] Smaller company size underperforms - company_size: 51-200 (lift: -21%)  \n\n---\n\n**INTENT SIGNALS:**  \n- [-] demo_requested: False (lift: -25%) - Missing a strong buying signal, but other factors compensate.  \n- [-] trial_requested: False (lift: -10%) - Indicates lower evaluation activity.  \n- [+] webinar_attended: True (lift: +27%) - Shows engagement and interest.  \n- [+] do_not_email: False (lift: +9%) - No email outreach restrictions.  \n- [+] do_not_call: False (lift: +9%) - No phone outreach restrictions.  \n\n---\n\n**INTERACTION EFFECTS:**  \n- [+] Strong synergy between company size and budget range - company_size × budget_range: +82% synergy (hidden gem combination).  \n- [+] Positive synergy between referral source and decision timeline - source × decision_timeline: +2% synergy (better than expected).  \n- [-] Negative synergy between decision timeline and lack of demo request - decision_timeline × demo_requested: -8% synergy (worse than expected).  \n\n---\n\n**SEGMENT/INTERACTION MATCHES:**  \n- [+] Matches multiple top-performing segments:  \n  - source: Referral (lift: +39%)  \n  - budget_range: $50K - $100K (lift: +28%)  \n  - decision_timeline: This Quarter (lift: +22%)  \n  - business_need: ESG/Sustainability (lift: +21%)  \n\n---\n\n**AVERAGE LIFT CALCULATION:**  \n- Individual lifts average: +14.5%  \n- Synergy adjustment: +27% (driven by strong +82% synergy between company_size and budget_range)  \n- Final adjusted lift: +41.5%  \n\n---\n\n**SIMILAR LEADS INSIGHT:**  \n- Similar lead conversion rate: 50.0% (well above baseline of 22.46%).  \n- Key pattern from converted leads: Higher demo request rate (44%), recent activity (40 days), and higher lead scores (64).  \n- Does this lead match? Yes, Rachel Martinez matches converted patterns with a high lead score (62), recent activity (32 days), and strong alignment with top-performing segments.  \n\n---\n\n**KEY POSITIVE FACTORS:**  \n1. [+] Referral source is a top-performing segment (source: Referral, lift: +39%).  \n2. [+] Strong synergy between company size and budget range (synergy: +82%).  \n3. [+] Recent engagement indicates active interest (recency: 32 days, lift: +41%).  \n\n---\n\n**KEY RISK FACTORS:**  \n1. [-] Demo not requested (demo_requested: False, lift: -25%).  \n2. [-] Smaller company size underperforms (company_size: 51-200, lift: -21%).  \n\n---\n\n**RED FLAGS:**  \nNone. No critical outreach restrictions (do_not_email=False, do_not_call=False).  \n\n---\n\n**RECOMMENDED ACTION:**  \nContact Rachel Martinez soon because:  \n- [+] Referral source (+39% lift) and decision timeline (+22% lift) indicate strong alignment with top-performing segments.  \n- [+] Strong synergy between company size and budget range (+82% synergy) suggests this lead is a hidden gem.  \n- [+] Recent engagement (32 days, +41% lift) and webinar attendance (+27% lift) show active interest.  \n\n**Recommended outreach:** Both email and phone, as there are no opt-out restrictions.  \n**Talking points:**  \n- Highlight how GreenTech Innovations can achieve their ESG/Sustainability goals with Sustainable1 (product_interest: Sustainable1, lift: +7%).  \n- Encourage Rachel to request a demo to explore the solution further (demo_requested=False, missing +69% lift opportunity).  \n- Emphasize the urgency of acting within their decision timeline (\"This Quarter\").  \n\n"
+            }
+          ],
+          "role": "assistant"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "previous_response_id": null,
+      "prompt_cache_key": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "safety_identifier": null,
+      "service_tier": "default",
+      "store": true,
+      "temperature": 0.1,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tools": [],
+      "top_logprobs": 0,
+      "top_p": 1.0,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 3725,
+        "input_tokens_details": {
+          "cached_tokens": 3072
+        },
+        "output_tokens": 1035,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4760
+      },
+      "user": null,
+      "metadata": {}
+    }
+  },
+  "extracted_content": "**PRIORITY: HIGH**\n\n---\n\n**SCORE BAND:**  \nLead Score: 62 -> Band: High (conversion: 37%, lift: +65%)\n\n---\n\n**METRIC SUMMARY:**  \n- [+] Strong referral source - source: Referral (lift: +39%)  \n- [+] Recent engagement - recency: 32 days (lift: +41%)  \n- [+] Budget aligns with high-performing range - budget_range: $50K - $100K (lift: +28%)  \n- [+] Attended webinar - webinar_attended: True (lift: +27%)  \n- [+] Decision timeline indicates urgency - decision_timeline: This Quarter (lift: +22%)  \n- [+] Business need aligns with ESG/Sustainability - business_need: ESG/Sustainability (lift: +21%)  \n- [+] No opt-out flags - do_not_email: False (lift: +9%), do_not_call: False (lift: +9%)  \n- [-] Demo not requested - demo_requested: False (lift: -25%)  \n- [-] Smaller company size underperforms - company_size: 51-200 (lift: -21%)  \n\n---\n\n**INTENT SIGNALS:**  \n- [-] demo_requested: False (lift: -25%) - Missing a strong buying signal, but other factors compensate.  \n- [-] trial_requested: False (lift: -10%) - Indicates lower evaluation activity.  \n- [+] webinar_attended: True (lift: +27%) - Shows engagement and interest.  \n- [+] do_not_email: False (lift: +9%) - No email outreach restrictions.  \n- [+] do_not_call: False (lift: +9%) - No phone outreach restrictions.  \n\n---\n\n**INTERACTION EFFECTS:**  \n- [+] Strong synergy between company size and budget range - company_size × budget_range: +82% synergy (hidden gem combination).  \n- [+] Positive synergy between referral source and decision timeline - source × decision_timeline: +2% synergy (better than expected).  \n- [-] Negative synergy between decision timeline and lack of demo request - decision_timeline × demo_requested: -8% synergy (worse than expected).  \n\n---\n\n**SEGMENT/INTERACTION MATCHES:**  \n- [+] Matches multiple top-performing segments:  \n  - source: Referral (lift: +39%)  \n  - budget_range: $50K - $100K (lift: +28%)  \n  - decision_timeline: This Quarter (lift: +22%)  \n  - business_need: ESG/Sustainability (lift: +21%)  \n\n---\n\n**AVERAGE LIFT CALCULATION:**  \n- Individual lifts average: +14.5%  \n- Synergy adjustment: +27% (driven by strong +82% synergy between company_size and budget_range)  \n- Final adjusted lift: +41.5%  \n\n---\n\n**SIMILAR LEADS INSIGHT:**  \n- Similar lead conversion rate: 50.0% (well above baseline of 22.46%).  \n- Key pattern from converted leads: Higher demo request rate (44%), recent activity (40 days), and higher lead scores (64).  \n- Does this lead match? Yes, Rachel Martinez matches converted patterns with a high lead score (62), recent activity (32 days), and strong alignment with top-performing segments.  \n\n---\n\n**KEY POSITIVE FACTORS:**  \n1. [+] Referral source is a top-performing segment (source: Referral, lift: +39%).  \n2. [+] Strong synergy between company size and budget range (synergy: +82%).  \n3. [+] Recent engagement indicates active interest (recency: 32 days, lift: +41%).  \n\n---\n\n**KEY RISK FACTORS:**  \n1. [-] Demo not requested (demo_requested: False, lift: -25%).  \n2. [-] Smaller company size underperforms (company_size: 51-200, lift: -21%).  \n\n---\n\n**RED FLAGS:**  \nNone. No critical outreach restrictions (do_not_email=False, do_not_call=False).  \n\n---\n\n**RECOMMENDED ACTION:**  \nContact Rachel Martinez soon because:  \n- [+] Referral source (+39% lift) and decision timeline (+22% lift) indicate strong alignment with top-performing segments.  \n- [+] Strong synergy between company size and budget range (+82% synergy) suggests this lead is a hidden gem.  \n- [+] Recent engagement (32 days, +41% lift) and webinar attendance (+27% lift) show active interest.  \n\n**Recommended outreach:** Both email and phone, as there are no opt-out restrictions.  \n**Talking points:**  \n- Highlight how GreenTech Innovations can achieve their ESG/Sustainability goals with Sustainable1 (product_interest: Sustainable1, lift: +7%).  \n- Encourage Rachel to request a demo to explore the solution further (demo_requested=False, missing +69% lift opportunity).  \n- Emphasize the urgency of acting within their decision timeline (\"This Quarter\").  \n\n",
+  "response_id": "resp_0c986b466606a03800692de2b3718c8197ae5ec6ba835099e0"
+}

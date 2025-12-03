@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Interest__c</fullName>
+    <label>Product Interest</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Capital IQ Pro</fullName>
+                <default>false</default>
+                <label>Capital IQ Pro</label>
+            </value>
+            <value>
+                <fullName>Ratings</fullName>
+                <default>false</default>
+                <label>Ratings</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

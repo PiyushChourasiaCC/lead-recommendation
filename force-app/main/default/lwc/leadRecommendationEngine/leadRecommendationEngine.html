@@ -1,0 +1,134 @@
+<template>
+    <lightning-card title="Lead Recommendation Engine" icon-name="standard:bot">
+        <!-- Action Button in Card Actions Slot (Top Right) -->
+        <div slot="actions">
+            <lightning-button
+                variant="brand"
+                label="Analyze this Lead"
+                icon-name="utility:metrics"
+                onclick={handleAnalyzeLead}
+                disabled={isLoading}>
+            </lightning-button>
+        </div>
+        
+        <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+            
+            <!-- Loading Spinner - Centered -->
+            <template if:true={isLoading}>
+                <div class="loading-container">
+                    <lightning-spinner
+                        alternative-text="Analyzing lead..."
+                        size="large"
+                        variant="brand">
+                    </lightning-spinner>
+                </div>
+            </template>
+
+            <!-- Results Container - Half Screen Height with Scroll -->
+            <template if:true={hasAnalysis}>
+                <div class="results-container">
+                    
+                    <!-- Lead Score Header Card -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium score-card">
+                        <div class="slds-grid slds-wrap slds-grid_align-spread">
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                <h3 class="slds-text-heading_medium slds-m-bottom_x-small">
+                                    {analysisResult.leadName}
+                                </h3>
+                                <p class="slds-text-body_regular slds-text-color_weak">
+                                    {analysisResult.leadCompany}
+                                </p>
+                            </div>
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2 slds-text-align_right">
+                                <div class="lead-score">
+                                    <span class="score-label">Lead Score</span>
+                                    <span class="score-value">{analysisResult.leadScore}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lift Metrics Card -->
+
+                    <!-- AI Recommendation Card -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium recommendation-card">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            <lightning-icon icon-name="standard:marketing_actions" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                            AI-Powered Recommendation
+                        </h3>
+                        <div class="recommendation-content">
+                            <lightning-formatted-rich-text
+                                value={formattedRecommendation}>
+                            </lightning-formatted-rich-text>
+                        </div>
+                    </div>
+
+                    <!-- Chat Interface Card -->
+                    <div class="slds-box slds-theme_shade chat-card">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            <lightning-icon icon-name="standard:live_chat" size="x-small" class="slds-m-right_x-small"></lightning-icon>
+                            Ask Follow-up Questions
+                        </h3>
+                        
+                        <!-- Chat History -->
+                        <template if:true={hasChatHistory}>
+                            <div class="chat-history" lwc:ref="chatHistoryContainer">
+                                <template for:each={chatHistory} for:item="message">
+                                    <div key={message.id} class={message.cssClass}>
+                                        <div class="message-header">
+                                            <lightning-icon icon-name={message.icon} size="xx-small"></lightning-icon>
+                                            <span class="message-sender">{message.sender}</span>
+                                        </div>
+                                        <div class="message-text">
+                                            <lightning-formatted-rich-text
+                                                value={message.formattedText}>
+                                            </lightning-formatted-rich-text>
+                                        </div>
+                                    </div>
+                                </template>
+                            </div>
+                        </template>
+
+                        <!-- Chat Input -->
+                        <div class="slds-m-top_small">
+                            <div class="chat-input-container">
+                                <lightning-input
+                                    type="text"
+                                    label="Your Question"
+                                    value={followUpQuestion}
+                                    onchange={handleQuestionChange}
+                                    onkeyup={handleQuestionKeyUp}
+                                    disabled={isChatLoading}
+                                    placeholder="Ask anything about this lead analysis..."
+                                    class="chat-input-field">
+                                </lightning-input>
+                                <lightning-button
+                                    variant="brand"
+                                    label="Ask"
+                                    icon-name="utility:send"
+                                    onclick={handleAskQuestion}
+                                    disabled={isAskDisabled}
+                                    class="chat-ask-button">
+                                </lightning-button>
+                            </div>
+                            <template if:true={hasChatHistory}>
+                                <div class="slds-m-top_small">
+                                    <lightning-button
+                                        variant="neutral"
+                                        label="Clear Chat"
+                                        icon-name="utility:delete"
+                                        onclick={handleClearChat}
+                                        disabled={isChatLoading}>
+                                    </lightning-button>
+                                </div>
+                            </template>
+                        </div>
+                    </div>
+
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>
+

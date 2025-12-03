@@ -1,0 +1,2871 @@
+{
+  "_metadata": {
+    "computed_date": "2025-11-27 01:03:16",
+    "source_records": 10000,
+    "converted_records": 2246,
+    "version": "2.0",
+    "min_sample_size": 50
+  },
+  "baseline": {
+    "conversion_rate": 0.2246,
+    "total_leads": 10000,
+    "total_converted": 2246
+  },
+  "by_dimension": {
+    "industry": {
+      "Financial Services": {
+        "conversion_rate": 0.2569,
+        "lift": 0.144,
+        "n": 2806,
+        "converted": 721,
+        "reliable": true
+      },
+      "Tech": {
+        "conversion_rate": 0.234,
+        "lift": 0.0419,
+        "n": 2393,
+        "converted": 560,
+        "reliable": true
+      },
+      "Healthcare": {
+        "conversion_rate": 0.2219,
+        "lift": -0.0122,
+        "n": 942,
+        "converted": 209,
+        "reliable": true
+      },
+      "Energy": {
+        "conversion_rate": 0.2045,
+        "lift": -0.0894,
+        "n": 1457,
+        "converted": 298,
+        "reliable": true
+      },
+      "Manufacturing": {
+        "conversion_rate": 0.2008,
+        "lift": -0.106,
+        "n": 762,
+        "converted": 153,
+        "reliable": true
+      },
+      "Government": {
+        "conversion_rate": 0.1963,
+        "lift": -0.1259,
+        "n": 489,
+        "converted": 96,
+        "reliable": true
+      },
+      "Retail": {
+        "conversion_rate": 0.1687,
+        "lift": -0.249,
+        "n": 664,
+        "converted": 112,
+        "reliable": true
+      }
+    },
+    "company_size": {
+      "10000+": {
+        "conversion_rate": 0.2906,
+        "lift": 0.2938,
+        "n": 967,
+        "converted": 281,
+        "reliable": true
+      },
+      "5001-10000": {
+        "conversion_rate": 0.2684,
+        "lift": 0.1949,
+        "n": 1334,
+        "converted": 358,
+        "reliable": true
+      },
+      "1001-5000": {
+        "conversion_rate": 0.2475,
+        "lift": 0.1018,
+        "n": 1964,
+        "converted": 486,
+        "reliable": true
+      },
+      "201-500": {
+        "conversion_rate": 0.2195,
+        "lift": -0.0225,
+        "n": 1412,
+        "converted": 310,
+        "reliable": true
+      },
+      "501-1000": {
+        "conversion_rate": 0.2097,
+        "lift": -0.0665,
+        "n": 1450,
+        "converted": 304,
+        "reliable": true
+      },
+      "51-200": {
+        "conversion_rate": 0.1776,
+        "lift": -0.2092,
+        "n": 1430,
+        "converted": 254,
+        "reliable": true
+      },
+      "1-50": {
+        "conversion_rate": 0.1581,
+        "lift": -0.296,
+        "n": 936,
+        "converted": 148,
+        "reliable": true
+      }
+    },
+    "source": {
+      "Referral": {
+        "conversion_rate": 0.3123,
+        "lift": 0.3906,
+        "n": 1492,
+        "converted": 466,
+        "reliable": true
+      },
+      "Partner": {
+        "conversion_rate": 0.2557,
+        "lift": 0.1385,
+        "n": 1009,
+        "converted": 258,
+        "reliable": true
+      },
+      "Organic Search": {
+        "conversion_rate": 0.2316,
+        "lift": 0.031,
+        "n": 2535,
+        "converted": 587,
+        "reliable": true
+      },
+      "Event": {
+        "conversion_rate": 0.2236,
+        "lift": -0.0044,
+        "n": 1525,
+        "converted": 341,
+        "reliable": true
+      },
+      "Website": {
+        "conversion_rate": 0.2055,
+        "lift": -0.085,
+        "n": 1017,
+        "converted": 209,
+        "reliable": true
+      },
+      "Content Syndication": {
+        "conversion_rate": 0.1743,
+        "lift": -0.2241,
+        "n": 505,
+        "converted": 88,
+        "reliable": true
+      },
+      "Paid Ad": {
+        "conversion_rate": 0.1549,
+        "lift": -0.3102,
+        "n": 1917,
+        "converted": 297,
+        "reliable": true
+      }
+    },
+    "job_title": {
+      "VP Finance": {
+        "conversion_rate": 0.2674,
+        "lift": 0.1905,
+        "n": 561,
+        "converted": 150,
+        "reliable": true
+      },
+      "CEO": {
+        "conversion_rate": 0.2671,
+        "lift": 0.1893,
+        "n": 292,
+        "converted": 78,
+        "reliable": true
+      },
+      "CFO": {
+        "conversion_rate": 0.2439,
+        "lift": 0.0857,
+        "n": 488,
+        "converted": 119,
+        "reliable": true
+      },
+      "CIO": {
+        "conversion_rate": 0.2386,
+        "lift": 0.0625,
+        "n": 352,
+        "converted": 84,
+        "reliable": true
+      },
+      "VP Sales": {
+        "conversion_rate": 0.2358,
+        "lift": 0.05,
+        "n": 776,
+        "converted": 183,
+        "reliable": true
+      },
+      "CTO": {
+        "conversion_rate": 0.2355,
+        "lift": 0.0485,
+        "n": 293,
+        "converted": 69,
+        "reliable": true
+      },
+      "Analyst": {
+        "conversion_rate": 0.2348,
+        "lift": 0.0454,
+        "n": 954,
+        "converted": 224,
+        "reliable": true
+      },
+      "VP Strategy": {
+        "conversion_rate": 0.2323,
+        "lift": 0.0345,
+        "n": 439,
+        "converted": 102,
+        "reliable": true
+      },
+      "Director": {
+        "conversion_rate": 0.2266,
+        "lift": 0.0089,
+        "n": 1421,
+        "converted": 322,
+        "reliable": true
+      },
+      "Consultant": {
+        "conversion_rate": 0.2186,
+        "lift": -0.0269,
+        "n": 517,
+        "converted": 113,
+        "reliable": true
+      },
+      "Senior Analyst": {
+        "conversion_rate": 0.2082,
+        "lift": -0.0729,
+        "n": 1119,
+        "converted": 233,
+        "reliable": true
+      },
+      "Associate": {
+        "conversion_rate": 0.2029,
+        "lift": -0.0966,
+        "n": 621,
+        "converted": 126,
+        "reliable": true
+      },
+      "Manager": {
+        "conversion_rate": 0.1964,
+        "lift": -0.1253,
+        "n": 1690,
+        "converted": 332,
+        "reliable": true
+      }
+    },
+    "product_interest": {
+      "Sustainable1": {
+        "conversion_rate": 0.2404,
+        "lift": 0.0704,
+        "n": 1801,
+        "converted": 433,
+        "reliable": true
+      },
+      "Multiple Products": {
+        "conversion_rate": 0.2319,
+        "lift": 0.0327,
+        "n": 720,
+        "converted": 167,
+        "reliable": true
+      },
+      "Capital IQ Pro": {
+        "conversion_rate": 0.2229,
+        "lift": -0.0077,
+        "n": 3648,
+        "converted": 813,
+        "reliable": true
+      },
+      "Ratings": {
+        "conversion_rate": 0.2228,
+        "lift": -0.0079,
+        "n": 1086,
+        "converted": 242,
+        "reliable": true
+      },
+      "Dow Jones Indices": {
+        "conversion_rate": 0.2224,
+        "lift": -0.01,
+        "n": 796,
+        "converted": 177,
+        "reliable": true
+      },
+      "Commodity Insights": {
+        "conversion_rate": 0.2111,
+        "lift": -0.0601,
+        "n": 1170,
+        "converted": 247,
+        "reliable": true
+      },
+      "Unknown": {
+        "conversion_rate": 0.2026,
+        "lift": -0.0979,
+        "n": 306,
+        "converted": 62,
+        "reliable": true
+      }
+    },
+    "decision_timeline": {
+      "Immediate": {
+        "conversion_rate": 0.3641,
+        "lift": 0.6212,
+        "n": 953,
+        "converted": 347,
+        "reliable": true
+      },
+      "This Quarter": {
+        "conversion_rate": 0.2747,
+        "lift": 0.223,
+        "n": 2228,
+        "converted": 612,
+        "reliable": true
+      },
+      "Next Quarter": {
+        "conversion_rate": 0.2247,
+        "lift": 0.0002,
+        "n": 1963,
+        "converted": 441,
+        "reliable": true
+      },
+      "Unknown": {
+        "conversion_rate": 0.1625,
+        "lift": -0.2764,
+        "n": 603,
+        "converted": 98,
+        "reliable": true
+      },
+      "Next Year": {
+        "conversion_rate": 0.1545,
+        "lift": -0.312,
+        "n": 1372,
+        "converted": 212,
+        "reliable": true
+      },
+      "Just Researching": {
+        "conversion_rate": 0.1457,
+        "lift": -0.3514,
+        "n": 913,
+        "converted": 133,
+        "reliable": true
+      }
+    },
+    "budget_range": {
+      "$500K+": {
+        "conversion_rate": 0.3407,
+        "lift": 0.5168,
+        "n": 681,
+        "converted": 232,
+        "reliable": true
+      },
+      "$50K - $100K": {
+        "conversion_rate": 0.2867,
+        "lift": 0.2766,
+        "n": 143,
+        "converted": 41,
+        "reliable": true
+      },
+      "$250K - $500K": {
+        "conversion_rate": 0.2778,
+        "lift": 0.2368,
+        "n": 162,
+        "converted": 45,
+        "reliable": true
+      },
+      "$10K - $25K": {
+        "conversion_rate": 0.2281,
+        "lift": 0.0155,
+        "n": 171,
+        "converted": 39,
+        "reliable": true
+      },
+      "Unknown": {
+        "conversion_rate": 0.2103,
+        "lift": -0.0639,
+        "n": 4309,
+        "converted": 906,
+        "reliable": true
+      },
+      "$100K - $250K": {
+        "conversion_rate": 0.207,
+        "lift": -0.0781,
+        "n": 227,
+        "converted": 47,
+        "reliable": true
+      },
+      "$25K - $50K": {
+        "conversion_rate": 0.1761,
+        "lift": -0.2159,
+        "n": 159,
+        "converted": 28,
+        "reliable": true
+      },
+      "< $10K": {
+        "conversion_rate": 0.1538,
+        "lift": -0.315,
+        "n": 195,
+        "converted": 30,
+        "reliable": true
+      }
+    },
+    "current_vendor": {
+      "Morningstar": {
+        "conversion_rate": 0.2737,
+        "lift": 0.2188,
+        "n": 179,
+        "converted": 49,
+        "reliable": true
+      },
+      "Internal Solutions": {
+        "conversion_rate": 0.2678,
+        "lift": 0.1925,
+        "n": 631,
+        "converted": 169,
+        "reliable": true
+      },
+      "MSCI": {
+        "conversion_rate": 0.25,
+        "lift": 0.1131,
+        "n": 400,
+        "converted": 100,
+        "reliable": true
+      },
+      "Other": {
+        "conversion_rate": 0.2484,
+        "lift": 0.1058,
+        "n": 455,
+        "converted": 113,
+        "reliable": true
+      },
+      "FactSet": {
+        "conversion_rate": 0.2437,
+        "lift": 0.0849,
+        "n": 513,
+        "converted": 125,
+        "reliable": true
+      },
+      "Moody's": {
+        "conversion_rate": 0.2382,
+        "lift": 0.0608,
+        "n": 319,
+        "converted": 76,
+        "reliable": true
+      },
+      "Refinitiv": {
+        "conversion_rate": 0.2016,
+        "lift": -0.1023,
+        "n": 739,
+        "converted": 149,
+        "reliable": true
+      },
+      "Unknown": {
+        "conversion_rate": 0.1986,
+        "lift": -0.1158,
+        "n": 1284,
+        "converted": 255,
+        "reliable": true
+      },
+      "Bloomberg": {
+        "conversion_rate": 0.1876,
+        "lift": -0.1649,
+        "n": 1077,
+        "converted": 202,
+        "reliable": true
+      }
+    },
+    "business_need": {
+      "Compliance/Regulatory": {
+        "conversion_rate": 0.2834,
+        "lift": 0.262,
+        "n": 441,
+        "converted": 125,
+        "reliable": true
+      },
+      "ESG/Sustainability": {
+        "conversion_rate": 0.2725,
+        "lift": 0.2132,
+        "n": 389,
+        "converted": 106,
+        "reliable": true
+      },
+      "Corporate Strategy": {
+        "conversion_rate": 0.2461,
+        "lift": 0.0956,
+        "n": 382,
+        "converted": 94,
+        "reliable": true
+      },
+      "Credit Analysis": {
+        "conversion_rate": 0.238,
+        "lift": 0.0596,
+        "n": 479,
+        "converted": 114,
+        "reliable": true
+      },
+      "Trading/Execution": {
+        "conversion_rate": 0.2284,
+        "lift": 0.0168,
+        "n": 451,
+        "converted": 103,
+        "reliable": true
+      },
+      "Risk Management": {
+        "conversion_rate": 0.224,
+        "lift": -0.0029,
+        "n": 1027,
+        "converted": 230,
+        "reliable": true
+      },
+      "Competitive Intelligence": {
+        "conversion_rate": 0.2232,
+        "lift": -0.0064,
+        "n": 941,
+        "converted": 210,
+        "reliable": true
+      },
+      "Investment Research": {
+        "conversion_rate": 0.2195,
+        "lift": -0.0229,
+        "n": 2889,
+        "converted": 634,
+        "reliable": true
+      },
+      "General Market Data": {
+        "conversion_rate": 0.2045,
+        "lift": -0.0894,
+        "n": 1462,
+        "converted": 299,
+        "reliable": true
+      },
+      "Unknown": {
+        "conversion_rate": 0.0,
+        "lift": -1.0,
+        "n": 1,
+        "converted": 0,
+        "reliable": false
+      }
+    },
+    "content_downloaded": {
+      "Product Datasheet": {
+        "conversion_rate": 0.2487,
+        "lift": 0.1073,
+        "n": 1544,
+        "converted": 384,
+        "reliable": true
+      },
+      "ROI Calculator": {
+        "conversion_rate": 0.2222,
+        "lift": -0.0106,
+        "n": 144,
+        "converted": 32,
+        "reliable": true
+      },
+      "Case Study": {
+        "conversion_rate": 0.2199,
+        "lift": -0.0209,
+        "n": 1910,
+        "converted": 420,
+        "reliable": true
+      },
+      "Whitepaper": {
+        "conversion_rate": 0.2006,
+        "lift": -0.1067,
+        "n": 1276,
+        "converted": 256,
+        "reliable": true
+      },
+      "Industry Report": {
+        "conversion_rate": 0.1571,
+        "lift": -0.3005,
+        "n": 872,
+        "converted": 137,
+        "reliable": true
+      }
+    }
+  },
+  "by_intent_signal": {
+    "demo_requested": {
+      "True": {
+        "conversion_rate": 0.3793,
+        "lift": 0.6887,
+        "n": 2663,
+        "converted": 1010,
+        "reliable": true
+      },
+      "False": {
+        "conversion_rate": 0.1685,
+        "lift": -0.25,
+        "n": 7337,
+        "converted": 1236,
+        "reliable": true
+      }
+    },
+    "trial_requested": {
+      "True": {
+        "conversion_rate": 0.3814,
+        "lift": 0.6982,
+        "n": 1206,
+        "converted": 460,
+        "reliable": true
+      },
+      "False": {
+        "conversion_rate": 0.2031,
+        "lift": -0.0958,
+        "n": 8794,
+        "converted": 1786,
+        "reliable": true
+      }
+    },
+    "webinar_attended": {
+      "True": {
+        "conversion_rate": 0.2848,
+        "lift": 0.2681,
+        "n": 1285,
+        "converted": 366,
+        "reliable": true
+      },
+      "False": {
+        "conversion_rate": 0.2157,
+        "lift": -0.0395,
+        "n": 8715,
+        "converted": 1880,
+        "reliable": true
+      }
+    },
+    "do_not_email": {
+      "True": {
+        "conversion_rate": 0.0822,
+        "lift": -0.6341,
+        "n": 1229,
+        "converted": 101,
+        "reliable": true
+      },
+      "False": {
+        "conversion_rate": 0.2446,
+        "lift": 0.0889,
+        "n": 8771,
+        "converted": 2145,
+        "reliable": true
+      }
+    },
+    "do_not_call": {
+      "True": {
+        "conversion_rate": 0.0821,
+        "lift": -0.6346,
+        "n": 1194,
+        "converted": 98,
+        "reliable": true
+      },
+      "False": {
+        "conversion_rate": 0.2439,
+        "lift": 0.086,
+        "n": 8806,
+        "converted": 2148,
+        "reliable": true
+      }
+    }
+  },
+  "by_score_band": {
+    "Bad": {
+      "min_score": 0,
+      "max_score": 10,
+      "conversion_rate": 0.0258,
+      "lift": -0.8851,
+      "n": 2092,
+      "converted": 54
+    },
+    "Low": {
+      "min_score": 11,
+      "max_score": 30,
+      "conversion_rate": 0.09,
+      "lift": -0.5992,
+      "n": 2333,
+      "converted": 210
+    },
+    "Medium": {
+      "min_score": 31,
+      "max_score": 50,
+      "conversion_rate": 0.2099,
+      "lift": -0.0652,
+      "n": 2453,
+      "converted": 515
+    },
+    "High": {
+      "min_score": 51,
+      "max_score": 70,
+      "conversion_rate": 0.3699,
+      "lift": 0.6467,
+      "n": 1725,
+      "converted": 638
+    },
+    "Hot": {
+      "min_score": 71,
+      "max_score": 100,
+      "conversion_rate": 0.5934,
+      "lift": 1.6421,
+      "n": 1397,
+      "converted": 829
+    }
+  },
+  "interaction_effects": {
+    "industry\u00d7company_size": {
+      "Healthcare + 501-1000": {
+        "conversion_rate": 0.1333,
+        "combined_lift": -0.4064,
+        "industry_lift": -0.0122,
+        "company_size_lift": -0.0665,
+        "expected_lift": -0.0787,
+        "synergy": -0.3277,
+        "n": 135,
+        "converted": 18,
+        "reliable": true
+      },
+      "Healthcare + 10000+": {
+        "conversion_rate": 0.2025,
+        "combined_lift": -0.0983,
+        "industry_lift": -0.0122,
+        "company_size_lift": 0.2938,
+        "expected_lift": 0.2816,
+        "synergy": -0.3799,
+        "n": 79,
+        "converted": 16,
+        "reliable": true
+      },
+      "Healthcare + 5001-10000": {
+        "conversion_rate": 0.2578,
+        "combined_lift": 0.1479,
+        "industry_lift": -0.0122,
+        "company_size_lift": 0.1949,
+        "expected_lift": 0.1827,
+        "synergy": -0.0348,
+        "n": 128,
+        "converted": 33,
+        "reliable": true
+      },
+      "Healthcare + 1001-5000": {
+        "conversion_rate": 0.2727,
+        "combined_lift": 0.2143,
+        "industry_lift": -0.0122,
+        "company_size_lift": 0.1018,
+        "expected_lift": 0.0896,
+        "synergy": 0.1247,
+        "n": 198,
+        "converted": 54,
+        "reliable": true
+      },
+      "Healthcare + 201-500": {
+        "conversion_rate": 0.2624,
+        "combined_lift": 0.1683,
+        "industry_lift": -0.0122,
+        "company_size_lift": -0.0225,
+        "expected_lift": -0.0347,
+        "synergy": 0.203,
+        "n": 141,
+        "converted": 37,
+        "reliable": true
+      },
+      "Healthcare + 1-50": {
+        "conversion_rate": 0.1899,
+        "combined_lift": -0.1546,
+        "industry_lift": -0.0122,
+        "company_size_lift": -0.296,
+        "expected_lift": -0.3082,
+        "synergy": 0.1536,
+        "n": 79,
+        "converted": 15,
+        "reliable": true
+      },
+      "Healthcare + 51-200": {
+        "conversion_rate": 0.163,
+        "combined_lift": -0.2744,
+        "industry_lift": -0.0122,
+        "company_size_lift": -0.2092,
+        "expected_lift": -0.2214,
+        "synergy": -0.053,
+        "n": 135,
+        "converted": 22,
+        "reliable": true
+      },
+      "Energy + 501-1000": {
+        "conversion_rate": 0.2233,
+        "combined_lift": -0.0058,
+        "industry_lift": -0.0894,
+        "company_size_lift": -0.0665,
+        "expected_lift": -0.1559,
+        "synergy": 0.1501,
+        "n": 206,
+        "converted": 46,
+        "reliable": true
+      },
+      "Energy + 10000+": {
+        "conversion_rate": 0.2703,
+        "combined_lift": 0.2033,
+        "industry_lift": -0.0894,
+        "company_size_lift": 0.2938,
+        "expected_lift": 0.2044,
+        "synergy": -0.0011,
+        "n": 148,
+        "converted": 40,
+        "reliable": true
+      },
+      "Energy + 5001-10000": {
+        "conversion_rate": 0.218,
+        "combined_lift": -0.0293,
+        "industry_lift": -0.0894,
+        "company_size_lift": 0.1949,
+        "expected_lift": 0.1055,
+        "synergy": -0.1348,
+        "n": 211,
+        "converted": 46,
+        "reliable": true
+      },
+      "Energy + 1001-5000": {
+        "conversion_rate": 0.219,
+        "combined_lift": -0.025,
+        "industry_lift": -0.0894,
+        "company_size_lift": 0.1018,
+        "expected_lift": 0.0124,
+        "synergy": -0.0374,
+        "n": 274,
+        "converted": 60,
+        "reliable": true
+      },
+      "Energy + 201-500": {
+        "conversion_rate": 0.2167,
+        "combined_lift": -0.0353,
+        "industry_lift": -0.0894,
+        "company_size_lift": -0.0225,
+        "expected_lift": -0.1119,
+        "synergy": 0.0766,
+        "n": 180,
+        "converted": 39,
+        "reliable": true
+      },
+      "Energy + 1-50": {
+        "conversion_rate": 0.131,
+        "combined_lift": -0.4166,
+        "industry_lift": -0.0894,
+        "company_size_lift": -0.296,
+        "expected_lift": -0.3854,
+        "synergy": -0.0312,
+        "n": 145,
+        "converted": 19,
+        "reliable": true
+      },
+      "Energy + 51-200": {
+        "conversion_rate": 0.157,
+        "combined_lift": -0.3012,
+        "industry_lift": -0.0894,
+        "company_size_lift": -0.2092,
+        "expected_lift": -0.2986,
+        "synergy": -0.0026,
+        "n": 223,
+        "converted": 35,
+        "reliable": true
+      },
+      "Tech + 501-1000": {
+        "conversion_rate": 0.2238,
+        "combined_lift": -0.0034,
+        "industry_lift": 0.0419,
+        "company_size_lift": -0.0665,
+        "expected_lift": -0.0246,
+        "synergy": 0.0212,
+        "n": 344,
+        "converted": 77,
+        "reliable": true
+      },
+      "Tech + 10000+": {
+        "conversion_rate": 0.3307,
+        "combined_lift": 0.4723,
+        "industry_lift": 0.0419,
+        "company_size_lift": 0.2938,
+        "expected_lift": 0.3357,
+        "synergy": 0.1366,
+        "n": 251,
+        "converted": 83,
+        "reliable": true
+      },
+      "Tech + 5001-10000": {
+        "conversion_rate": 0.2853,
+        "combined_lift": 0.2701,
+        "industry_lift": 0.0419,
+        "company_size_lift": 0.1949,
+        "expected_lift": 0.2368,
+        "synergy": 0.0333,
+        "n": 319,
+        "converted": 91,
+        "reliable": true
+      },
+      "Tech + 1001-5000": {
+        "conversion_rate": 0.2262,
+        "combined_lift": 0.0072,
+        "industry_lift": 0.0419,
+        "company_size_lift": 0.1018,
+        "expected_lift": 0.1437,
+        "synergy": -0.1365,
+        "n": 473,
+        "converted": 107,
+        "reliable": true
+      },
+      "Tech + 201-500": {
+        "conversion_rate": 0.2216,
+        "combined_lift": -0.0134,
+        "industry_lift": 0.0419,
+        "company_size_lift": -0.0225,
+        "expected_lift": 0.0194,
+        "synergy": -0.0328,
+        "n": 352,
+        "converted": 78,
+        "reliable": true
+      },
+      "Tech + 1-50": {
+        "conversion_rate": 0.1659,
+        "combined_lift": -0.2615,
+        "industry_lift": 0.0419,
+        "company_size_lift": -0.296,
+        "expected_lift": -0.2541,
+        "synergy": -0.0074,
+        "n": 211,
+        "converted": 35,
+        "reliable": true
+      },
+      "Tech + 51-200": {
+        "conversion_rate": 0.1988,
+        "combined_lift": -0.1149,
+        "industry_lift": 0.0419,
+        "company_size_lift": -0.2092,
+        "expected_lift": -0.1673,
+        "synergy": 0.0524,
+        "n": 332,
+        "converted": 66,
+        "reliable": true
+      },
+      "Government + 501-1000": {
+        "conversion_rate": 0.1772,
+        "combined_lift": -0.211,
+        "industry_lift": -0.1259,
+        "company_size_lift": -0.0665,
+        "expected_lift": -0.1924,
+        "synergy": -0.0186,
+        "n": 79,
+        "converted": 14,
+        "reliable": true
+      },
+      "Government + 10000+": {
+        "conversion_rate": 0.22,
+        "combined_lift": -0.0205,
+        "industry_lift": -0.1259,
+        "company_size_lift": 0.2938,
+        "expected_lift": 0.1679,
+        "synergy": -0.1884,
+        "n": 50,
+        "converted": 11,
+        "reliable": true
+      },
+      "Government + 5001-10000": {
+        "conversion_rate": 0.1765,
+        "combined_lift": -0.2143,
+        "industry_lift": -0.1259,
+        "company_size_lift": 0.1949,
+        "expected_lift": 0.069,
+        "synergy": -0.2833,
+        "n": 68,
+        "converted": 12,
+        "reliable": true
+      },
+      "Government + 1001-5000": {
+        "conversion_rate": 0.2258,
+        "combined_lift": 0.0054,
+        "industry_lift": -0.1259,
+        "company_size_lift": 0.1018,
+        "expected_lift": -0.0241,
+        "synergy": 0.0295,
+        "n": 93,
+        "converted": 21,
+        "reliable": true
+      },
+      "Government + 201-500": {
+        "conversion_rate": 0.2571,
+        "combined_lift": 0.1449,
+        "industry_lift": -0.1259,
+        "company_size_lift": -0.0225,
+        "expected_lift": -0.1484,
+        "synergy": 0.2933,
+        "n": 70,
+        "converted": 18,
+        "reliable": true
+      },
+      "Government + 1-50": {
+        "conversion_rate": 0.0909,
+        "combined_lift": -0.5952,
+        "industry_lift": -0.1259,
+        "company_size_lift": -0.296,
+        "expected_lift": -0.4219,
+        "synergy": -0.1733,
+        "n": 44,
+        "converted": 4,
+        "reliable": false
+      },
+      "Government + 51-200": {
+        "conversion_rate": 0.1724,
+        "combined_lift": -0.2324,
+        "industry_lift": -0.1259,
+        "company_size_lift": -0.2092,
+        "expected_lift": -0.3351,
+        "synergy": 0.1027,
+        "n": 58,
+        "converted": 10,
+        "reliable": true
+      },
+      "Financial Services + 501-1000": {
+        "conversion_rate": 0.241,
+        "combined_lift": 0.0729,
+        "industry_lift": 0.144,
+        "company_size_lift": -0.0665,
+        "expected_lift": 0.0775,
+        "synergy": -0.0046,
+        "n": 415,
+        "converted": 100,
+        "reliable": true
+      },
+      "Financial Services + 10000+": {
+        "conversion_rate": 0.3678,
+        "combined_lift": 0.6376,
+        "industry_lift": 0.144,
+        "company_size_lift": 0.2938,
+        "expected_lift": 0.4378,
+        "synergy": 0.1998,
+        "n": 261,
+        "converted": 96,
+        "reliable": true
+      },
+      "Financial Services + 5001-10000": {
+        "conversion_rate": 0.2997,
+        "combined_lift": 0.3346,
+        "industry_lift": 0.144,
+        "company_size_lift": 0.1949,
+        "expected_lift": 0.3389,
+        "synergy": -0.0043,
+        "n": 387,
+        "converted": 116,
+        "reliable": true
+      },
+      "Financial Services + 1001-5000": {
+        "conversion_rate": 0.2874,
+        "combined_lift": 0.2794,
+        "industry_lift": 0.144,
+        "company_size_lift": 0.1018,
+        "expected_lift": 0.2458,
+        "synergy": 0.0336,
+        "n": 522,
+        "converted": 150,
+        "reliable": true
+      },
+      "Financial Services + 201-500": {
+        "conversion_rate": 0.2444,
+        "combined_lift": 0.0881,
+        "industry_lift": 0.144,
+        "company_size_lift": -0.0225,
+        "expected_lift": 0.1215,
+        "synergy": -0.0334,
+        "n": 401,
+        "converted": 98,
+        "reliable": true
+      },
+      "Financial Services + 1-50": {
+        "conversion_rate": 0.1946,
+        "combined_lift": -0.1338,
+        "industry_lift": 0.144,
+        "company_size_lift": -0.296,
+        "expected_lift": -0.152,
+        "synergy": 0.0182,
+        "n": 257,
+        "converted": 50,
+        "reliable": true
+      },
+      "Financial Services + 51-200": {
+        "conversion_rate": 0.2015,
+        "combined_lift": -0.103,
+        "industry_lift": 0.144,
+        "company_size_lift": -0.2092,
+        "expected_lift": -0.0652,
+        "synergy": -0.0378,
+        "n": 412,
+        "converted": 83,
+        "reliable": true
+      },
+      "Manufacturing + 501-1000": {
+        "conversion_rate": 0.2143,
+        "combined_lift": -0.0459,
+        "industry_lift": -0.106,
+        "company_size_lift": -0.0665,
+        "expected_lift": -0.1725,
+        "synergy": 0.1266,
+        "n": 112,
+        "converted": 24,
+        "reliable": true
+      },
+      "Manufacturing + 10000+": {
+        "conversion_rate": 0.1754,
+        "combined_lift": -0.2189,
+        "industry_lift": -0.106,
+        "company_size_lift": 0.2938,
+        "expected_lift": 0.1878,
+        "synergy": -0.4067,
+        "n": 57,
+        "converted": 10,
+        "reliable": true
+      },
+      "Manufacturing + 5001-10000": {
+        "conversion_rate": 0.2609,
+        "combined_lift": 0.1615,
+        "industry_lift": -0.106,
+        "company_size_lift": 0.1949,
+        "expected_lift": 0.0889,
+        "synergy": 0.0726,
+        "n": 92,
+        "converted": 24,
+        "reliable": true
+      },
+      "Manufacturing + 1001-5000": {
+        "conversion_rate": 0.2469,
+        "combined_lift": 0.0993,
+        "industry_lift": -0.106,
+        "company_size_lift": 0.1018,
+        "expected_lift": -0.0042,
+        "synergy": 0.1035,
+        "n": 162,
+        "converted": 40,
+        "reliable": true
+      },
+      "Manufacturing + 201-500": {
+        "conversion_rate": 0.1683,
+        "combined_lift": -0.2506,
+        "industry_lift": -0.106,
+        "company_size_lift": -0.0225,
+        "expected_lift": -0.1285,
+        "synergy": -0.1221,
+        "n": 101,
+        "converted": 17,
+        "reliable": true
+      },
+      "Manufacturing + 1-50": {
+        "conversion_rate": 0.1609,
+        "combined_lift": -0.2835,
+        "industry_lift": -0.106,
+        "company_size_lift": -0.296,
+        "expected_lift": -0.402,
+        "synergy": 0.1185,
+        "n": 87,
+        "converted": 14,
+        "reliable": true
+      },
+      "Manufacturing + 51-200": {
+        "conversion_rate": 0.1019,
+        "combined_lift": -0.5465,
+        "industry_lift": -0.106,
+        "company_size_lift": -0.2092,
+        "expected_lift": -0.3152,
+        "synergy": -0.2313,
+        "n": 108,
+        "converted": 11,
+        "reliable": true
+      },
+      "Retail + 501-1000": {
+        "conversion_rate": 0.1667,
+        "combined_lift": -0.2579,
+        "industry_lift": -0.249,
+        "company_size_lift": -0.0665,
+        "expected_lift": -0.3155,
+        "synergy": 0.0576,
+        "n": 102,
+        "converted": 17,
+        "reliable": true
+      },
+      "Retail + 10000+": {
+        "conversion_rate": 0.2121,
+        "combined_lift": -0.0556,
+        "industry_lift": -0.249,
+        "company_size_lift": 0.2938,
+        "expected_lift": 0.0448,
+        "synergy": -0.1004,
+        "n": 66,
+        "converted": 14,
+        "reliable": true
+      },
+      "Retail + 5001-10000": {
+        "conversion_rate": 0.2419,
+        "combined_lift": 0.0772,
+        "industry_lift": -0.249,
+        "company_size_lift": 0.1949,
+        "expected_lift": -0.0541,
+        "synergy": 0.1313,
+        "n": 62,
+        "converted": 15,
+        "reliable": true
+      },
+      "Retail + 1001-5000": {
+        "conversion_rate": 0.2266,
+        "combined_lift": 0.0087,
+        "industry_lift": -0.249,
+        "company_size_lift": 0.1018,
+        "expected_lift": -0.1472,
+        "synergy": 0.1559,
+        "n": 128,
+        "converted": 29,
+        "reliable": true
+      },
+      "Retail + 201-500": {
+        "conversion_rate": 0.12,
+        "combined_lift": -0.4657,
+        "industry_lift": -0.249,
+        "company_size_lift": -0.0225,
+        "expected_lift": -0.2715,
+        "synergy": -0.1942,
+        "n": 100,
+        "converted": 12,
+        "reliable": true
+      },
+      "Retail + 1-50": {
+        "conversion_rate": 0.1389,
+        "combined_lift": -0.3816,
+        "industry_lift": -0.249,
+        "company_size_lift": -0.296,
+        "expected_lift": -0.545,
+        "synergy": 0.1634,
+        "n": 72,
+        "converted": 10,
+        "reliable": true
+      },
+      "Retail + 51-200": {
+        "conversion_rate": 0.14,
+        "combined_lift": -0.3767,
+        "industry_lift": -0.249,
+        "company_size_lift": -0.2092,
+        "expected_lift": -0.4582,
+        "synergy": 0.0815,
+        "n": 100,
+        "converted": 14,
+        "reliable": true
+      }
+    },
+    "source\u00d7decision_timeline": {
+      "Organic Search + Next Year": {
+        "conversion_rate": 0.1694,
+        "combined_lift": -0.2456,
+        "source_lift": 0.031,
+        "decision_timeline_lift": -0.312,
+        "expected_lift": -0.281,
+        "synergy": 0.0354,
+        "n": 360,
+        "converted": 61,
+        "reliable": true
+      },
+      "Organic Search + Next Quarter": {
+        "conversion_rate": 0.2162,
+        "combined_lift": -0.0373,
+        "source_lift": 0.031,
+        "decision_timeline_lift": 0.0002,
+        "expected_lift": 0.0312,
+        "synergy": -0.0685,
+        "n": 481,
+        "converted": 104,
+        "reliable": true
+      },
+      "Organic Search + Just Researching": {
+        "conversion_rate": 0.1444,
+        "combined_lift": -0.3571,
+        "source_lift": 0.031,
+        "decision_timeline_lift": -0.3514,
+        "expected_lift": -0.3204,
+        "synergy": -0.0367,
+        "n": 277,
+        "converted": 40,
+        "reliable": true
+      },
+      "Organic Search + Unknown": {
+        "conversion_rate": 0.1845,
+        "combined_lift": -0.1784,
+        "source_lift": 0.031,
+        "decision_timeline_lift": -0.2764,
+        "expected_lift": -0.2454,
+        "synergy": 0.067,
+        "n": 168,
+        "converted": 31,
+        "reliable": true
+      },
+      "Organic Search + Immediate": {
+        "conversion_rate": 0.3667,
+        "combined_lift": 0.6325,
+        "source_lift": 0.031,
+        "decision_timeline_lift": 0.6212,
+        "expected_lift": 0.6522,
+        "synergy": -0.0197,
+        "n": 210,
+        "converted": 77,
+        "reliable": true
+      },
+      "Organic Search + This Quarter": {
+        "conversion_rate": 0.3062,
+        "combined_lift": 0.3631,
+        "source_lift": 0.031,
+        "decision_timeline_lift": 0.223,
+        "expected_lift": 0.254,
+        "synergy": 0.1091,
+        "n": 552,
+        "converted": 169,
+        "reliable": true
+      },
+      "Paid Ad + Next Year": {
+        "conversion_rate": 0.0791,
+        "combined_lift": -0.6477,
+        "source_lift": -0.3102,
+        "decision_timeline_lift": -0.312,
+        "expected_lift": -0.6222,
+        "synergy": -0.0255,
+        "n": 278,
+        "converted": 22,
+        "reliable": true
+      },
+      "Paid Ad + Next Quarter": {
+        "conversion_rate": 0.1676,
+        "combined_lift": -0.2539,
+        "source_lift": -0.3102,
+        "decision_timeline_lift": 0.0002,
+        "expected_lift": -0.31,
+        "synergy": 0.0561,
+        "n": 364,
+        "converted": 61,
+        "reliable": true
+      },
+      "Paid Ad + Just Researching": {
+        "conversion_rate": 0.1053,
+        "combined_lift": -0.5313,
+        "source_lift": -0.3102,
+        "decision_timeline_lift": -0.3514,
+        "expected_lift": -0.6616,
+        "synergy": 0.1303,
+        "n": 209,
+        "converted": 22,
+        "reliable": true
+      },
+      "Paid Ad + Unknown": {
+        "conversion_rate": 0.1066,
+        "combined_lift": -0.5256,
+        "source_lift": -0.3102,
+        "decision_timeline_lift": -0.2764,
+        "expected_lift": -0.5866,
+        "synergy": 0.061,
+        "n": 122,
+        "converted": 13,
+        "reliable": true
+      },
+      "Paid Ad + Immediate": {
+        "conversion_rate": 0.3106,
+        "combined_lift": 0.3827,
+        "source_lift": -0.3102,
+        "decision_timeline_lift": 0.6212,
+        "expected_lift": 0.311,
+        "synergy": 0.0717,
+        "n": 161,
+        "converted": 50,
+        "reliable": true
+      },
+      "Paid Ad + This Quarter": {
+        "conversion_rate": 0.1804,
+        "combined_lift": -0.1967,
+        "source_lift": -0.3102,
+        "decision_timeline_lift": 0.223,
+        "expected_lift": -0.0872,
+        "synergy": -0.1095,
+        "n": 388,
+        "converted": 70,
+        "reliable": true
+      },
+      "Website + Next Year": {
+        "conversion_rate": 0.1656,
+        "combined_lift": -0.2627,
+        "source_lift": -0.085,
+        "decision_timeline_lift": -0.312,
+        "expected_lift": -0.397,
+        "synergy": 0.1343,
+        "n": 157,
+        "converted": 26,
+        "reliable": true
+      },
+      "Website + Next Quarter": {
+        "conversion_rate": 0.1863,
+        "combined_lift": -0.1706,
+        "source_lift": -0.085,
+        "decision_timeline_lift": 0.0002,
+        "expected_lift": -0.0848,
+        "synergy": -0.0858,
+        "n": 204,
+        "converted": 38,
+        "reliable": true
+      },
+      "Website + Just Researching": {
+        "conversion_rate": 0.0875,
+        "combined_lift": -0.6104,
+        "source_lift": -0.085,
+        "decision_timeline_lift": -0.3514,
+        "expected_lift": -0.4364,
+        "synergy": -0.174,
+        "n": 80,
+        "converted": 7,
+        "reliable": true
+      },
+      "Website + Unknown": {
+        "conversion_rate": 0.1176,
+        "combined_lift": -0.4762,
+        "source_lift": -0.085,
+        "decision_timeline_lift": -0.2764,
+        "expected_lift": -0.3614,
+        "synergy": -0.1148,
+        "n": 68,
+        "converted": 8,
+        "reliable": true
+      },
+      "Website + Immediate": {
+        "conversion_rate": 0.3854,
+        "combined_lift": 0.716,
+        "source_lift": -0.085,
+        "decision_timeline_lift": 0.6212,
+        "expected_lift": 0.5362,
+        "synergy": 0.1798,
+        "n": 96,
+        "converted": 37,
+        "reliable": true
+      },
+      "Website + This Quarter": {
+        "conversion_rate": 0.2405,
+        "combined_lift": 0.0708,
+        "source_lift": -0.085,
+        "decision_timeline_lift": 0.223,
+        "expected_lift": 0.138,
+        "synergy": -0.0672,
+        "n": 237,
+        "converted": 57,
+        "reliable": true
+      },
+      "Partner + Next Year": {
+        "conversion_rate": 0.2016,
+        "combined_lift": -0.1023,
+        "source_lift": 0.1385,
+        "decision_timeline_lift": -0.312,
+        "expected_lift": -0.1735,
+        "synergy": 0.0712,
+        "n": 124,
+        "converted": 25,
+        "reliable": true
+      },
+      "Partner + Next Quarter": {
+        "conversion_rate": 0.2743,
+        "combined_lift": 0.2214,
+        "source_lift": 0.1385,
+        "decision_timeline_lift": 0.0002,
+        "expected_lift": 0.1387,
+        "synergy": 0.0827,
+        "n": 226,
+        "converted": 62,
+        "reliable": true
+      },
+      "Partner + Just Researching": {
+        "conversion_rate": 0.28,
+        "combined_lift": 0.2467,
+        "source_lift": 0.1385,
+        "decision_timeline_lift": -0.3514,
+        "expected_lift": -0.2129,
+        "synergy": 0.4596,
+        "n": 75,
+        "converted": 21,
+        "reliable": true
+      },
+      "Partner + Unknown": {
+        "conversion_rate": 0.1905,
+        "combined_lift": -0.1519,
+        "source_lift": 0.1385,
+        "decision_timeline_lift": -0.2764,
+        "expected_lift": -0.1379,
+        "synergy": -0.014,
+        "n": 42,
+        "converted": 8,
+        "reliable": false
+      },
+      "Partner + Immediate": {
+        "conversion_rate": 0.37,
+        "combined_lift": 0.6474,
+        "source_lift": 0.1385,
+        "decision_timeline_lift": 0.6212,
+        "expected_lift": 0.7597,
+        "synergy": -0.1123,
+        "n": 100,
+        "converted": 37,
+        "reliable": true
+      },
+      "Partner + This Quarter": {
+        "conversion_rate": 0.2677,
+        "combined_lift": 0.192,
+        "source_lift": 0.1385,
+        "decision_timeline_lift": 0.223,
+        "expected_lift": 0.3615,
+        "synergy": -0.1695,
+        "n": 254,
+        "converted": 68,
+        "reliable": true
+      },
+      "Referral + Next Year": {
+        "conversion_rate": 0.2081,
+        "combined_lift": -0.0734,
+        "source_lift": 0.3906,
+        "decision_timeline_lift": -0.312,
+        "expected_lift": 0.0786,
+        "synergy": -0.152,
+        "n": 197,
+        "converted": 41,
+        "reliable": true
+      },
+      "Referral + Next Quarter": {
+        "conversion_rate": 0.3007,
+        "combined_lift": 0.3388,
+        "source_lift": 0.3906,
+        "decision_timeline_lift": 0.0002,
+        "expected_lift": 0.3908,
+        "synergy": -0.052,
+        "n": 286,
+        "converted": 86,
+        "reliable": true
+      },
+      "Referral + Just Researching": {
+        "conversion_rate": 0.2476,
+        "combined_lift": 0.1025,
+        "source_lift": 0.3906,
+        "decision_timeline_lift": -0.3514,
+        "expected_lift": 0.0392,
+        "synergy": 0.0633,
+        "n": 105,
+        "converted": 26,
+        "reliable": true
+      },
+      "Referral + Unknown": {
+        "conversion_rate": 0.3165,
+        "combined_lift": 0.409,
+        "source_lift": 0.3906,
+        "decision_timeline_lift": -0.2764,
+        "expected_lift": 0.1142,
+        "synergy": 0.2948,
+        "n": 79,
+        "converted": 25,
+        "reliable": true
+      },
+      "Referral + Immediate": {
+        "conversion_rate": 0.4444,
+        "combined_lift": 0.9788,
+        "source_lift": 0.3906,
+        "decision_timeline_lift": 0.6212,
+        "expected_lift": 1.0118,
+        "synergy": -0.033,
+        "n": 189,
+        "converted": 84,
+        "reliable": true
+      },
+      "Referral + This Quarter": {
+        "conversion_rate": 0.3666,
+        "combined_lift": 0.6321,
+        "source_lift": 0.3906,
+        "decision_timeline_lift": 0.223,
+        "expected_lift": 0.6136,
+        "synergy": 0.0185,
+        "n": 341,
+        "converted": 125,
+        "reliable": true
+      },
+      "Event + Next Year": {
+        "conversion_rate": 0.1593,
+        "combined_lift": -0.2906,
+        "source_lift": -0.0044,
+        "decision_timeline_lift": -0.312,
+        "expected_lift": -0.3164,
+        "synergy": 0.0258,
+        "n": 182,
+        "converted": 29,
+        "reliable": true
+      },
+      "Event + Next Quarter": {
+        "conversion_rate": 0.229,
+        "combined_lift": 0.0197,
+        "source_lift": -0.0044,
+        "decision_timeline_lift": 0.0002,
+        "expected_lift": -0.0042,
+        "synergy": 0.0239,
+        "n": 310,
+        "converted": 71,
+        "reliable": true
+      },
+      "Event + Just Researching": {
+        "conversion_rate": 0.1092,
+        "combined_lift": -0.5136,
+        "source_lift": -0.0044,
+        "decision_timeline_lift": -0.3514,
+        "expected_lift": -0.3558,
+        "synergy": -0.1578,
+        "n": 119,
+        "converted": 13,
+        "reliable": true
+      },
+      "Event + Unknown": {
+        "conversion_rate": 0.0854,
+        "combined_lift": -0.6199,
+        "source_lift": -0.0044,
+        "decision_timeline_lift": -0.2764,
+        "expected_lift": -0.2808,
+        "synergy": -0.3391,
+        "n": 82,
+        "converted": 7,
+        "reliable": true
+      },
+      "Event + Immediate": {
+        "conversion_rate": 0.3141,
+        "combined_lift": 0.3985,
+        "source_lift": -0.0044,
+        "decision_timeline_lift": 0.6212,
+        "expected_lift": 0.6168,
+        "synergy": -0.2183,
+        "n": 156,
+        "converted": 49,
+        "reliable": true
+      },
+      "Event + This Quarter": {
+        "conversion_rate": 0.275,
+        "combined_lift": 0.2244,
+        "source_lift": -0.0044,
+        "decision_timeline_lift": 0.223,
+        "expected_lift": 0.2186,
+        "synergy": 0.0058,
+        "n": 360,
+        "converted": 99,
+        "reliable": true
+      },
+      "Content Syndication + Next Year": {
+        "conversion_rate": 0.1081,
+        "combined_lift": -0.5187,
+        "source_lift": -0.2241,
+        "decision_timeline_lift": -0.312,
+        "expected_lift": -0.5361,
+        "synergy": 0.0174,
+        "n": 74,
+        "converted": 8,
+        "reliable": true
+      },
+      "Content Syndication + Next Quarter": {
+        "conversion_rate": 0.2065,
+        "combined_lift": -0.0805,
+        "source_lift": -0.2241,
+        "decision_timeline_lift": 0.0002,
+        "expected_lift": -0.2239,
+        "synergy": 0.1434,
+        "n": 92,
+        "converted": 19,
+        "reliable": true
+      },
+      "Content Syndication + Just Researching": {
+        "conversion_rate": 0.0833,
+        "combined_lift": -0.629,
+        "source_lift": -0.2241,
+        "decision_timeline_lift": -0.3514,
+        "expected_lift": -0.5755,
+        "synergy": -0.0535,
+        "n": 48,
+        "converted": 4,
+        "reliable": false
+      },
+      "Content Syndication + Unknown": {
+        "conversion_rate": 0.1429,
+        "combined_lift": -0.3639,
+        "source_lift": -0.2241,
+        "decision_timeline_lift": -0.2764,
+        "expected_lift": -0.5005,
+        "synergy": 0.1366,
+        "n": 42,
+        "converted": 6,
+        "reliable": false
+      },
+      "Content Syndication + Immediate": {
+        "conversion_rate": 0.3171,
+        "combined_lift": 0.4117,
+        "source_lift": -0.2241,
+        "decision_timeline_lift": 0.6212,
+        "expected_lift": 0.3971,
+        "synergy": 0.0146,
+        "n": 41,
+        "converted": 13,
+        "reliable": false
+      },
+      "Content Syndication + This Quarter": {
+        "conversion_rate": 0.25,
+        "combined_lift": 0.1131,
+        "source_lift": -0.2241,
+        "decision_timeline_lift": 0.223,
+        "expected_lift": -0.0011,
+        "synergy": 0.1142,
+        "n": 96,
+        "converted": 24,
+        "reliable": true
+      }
+    },
+    "source\u00d7demo_requested": {
+      "Organic Search + False": {
+        "conversion_rate": 0.1764,
+        "combined_lift": -0.2147,
+        "source_lift": 0.031,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.219,
+        "synergy": 0.0043,
+        "n": 1803,
+        "converted": 318,
+        "reliable": true
+      },
+      "Organic Search + True": {
+        "conversion_rate": 0.3675,
+        "combined_lift": 0.6362,
+        "source_lift": 0.031,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.7197,
+        "synergy": -0.0835,
+        "n": 732,
+        "converted": 269,
+        "reliable": true
+      },
+      "Paid Ad + False": {
+        "conversion_rate": 0.1233,
+        "combined_lift": -0.451,
+        "source_lift": -0.3102,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.5602,
+        "synergy": 0.1092,
+        "n": 1557,
+        "converted": 192,
+        "reliable": true
+      },
+      "Paid Ad + True": {
+        "conversion_rate": 0.2917,
+        "combined_lift": 0.2986,
+        "source_lift": -0.3102,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.3785,
+        "synergy": -0.0799,
+        "n": 360,
+        "converted": 105,
+        "reliable": true
+      },
+      "Website + False": {
+        "conversion_rate": 0.1664,
+        "combined_lift": -0.2589,
+        "source_lift": -0.085,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.335,
+        "synergy": 0.0761,
+        "n": 751,
+        "converted": 125,
+        "reliable": true
+      },
+      "Website + True": {
+        "conversion_rate": 0.3158,
+        "combined_lift": 0.406,
+        "source_lift": -0.085,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.6037,
+        "synergy": -0.1977,
+        "n": 266,
+        "converted": 84,
+        "reliable": true
+      },
+      "Partner + False": {
+        "conversion_rate": 0.192,
+        "combined_lift": -0.1452,
+        "source_lift": 0.1385,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.1115,
+        "synergy": -0.0337,
+        "n": 724,
+        "converted": 139,
+        "reliable": true
+      },
+      "Partner + True": {
+        "conversion_rate": 0.4175,
+        "combined_lift": 0.8591,
+        "source_lift": 0.1385,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.8272,
+        "synergy": 0.0319,
+        "n": 285,
+        "converted": 119,
+        "reliable": true
+      },
+      "Referral + False": {
+        "conversion_rate": 0.2304,
+        "combined_lift": 0.0258,
+        "source_lift": 0.3906,
+        "demo_requested_lift": -0.25,
+        "expected_lift": 0.1406,
+        "synergy": -0.1148,
+        "n": 1007,
+        "converted": 232,
+        "reliable": true
+      },
+      "Referral + True": {
+        "conversion_rate": 0.4825,
+        "combined_lift": 1.1481,
+        "source_lift": 0.3906,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 1.0793,
+        "synergy": 0.0688,
+        "n": 485,
+        "converted": 234,
+        "reliable": true
+      },
+      "Event + False": {
+        "conversion_rate": 0.1625,
+        "combined_lift": -0.2763,
+        "source_lift": -0.0044,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.2544,
+        "synergy": -0.0219,
+        "n": 1089,
+        "converted": 177,
+        "reliable": true
+      },
+      "Event + True": {
+        "conversion_rate": 0.3761,
+        "combined_lift": 0.6747,
+        "source_lift": -0.0044,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.6843,
+        "synergy": -0.0096,
+        "n": 436,
+        "converted": 164,
+        "reliable": true
+      },
+      "Content Syndication + False": {
+        "conversion_rate": 0.1305,
+        "combined_lift": -0.4188,
+        "source_lift": -0.2241,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.4741,
+        "synergy": 0.0553,
+        "n": 406,
+        "converted": 53,
+        "reliable": true
+      },
+      "Content Syndication + True": {
+        "conversion_rate": 0.3535,
+        "combined_lift": 0.5741,
+        "source_lift": -0.2241,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.4646,
+        "synergy": 0.1095,
+        "n": 99,
+        "converted": 35,
+        "reliable": true
+      }
+    },
+    "industry\u00d7demo_requested": {
+      "Healthcare + False": {
+        "conversion_rate": 0.1605,
+        "combined_lift": -0.2856,
+        "industry_lift": -0.0122,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.2622,
+        "synergy": -0.0234,
+        "n": 698,
+        "converted": 112,
+        "reliable": true
+      },
+      "Healthcare + True": {
+        "conversion_rate": 0.3975,
+        "combined_lift": 0.77,
+        "industry_lift": -0.0122,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.6765,
+        "synergy": 0.0935,
+        "n": 244,
+        "converted": 97,
+        "reliable": true
+      },
+      "Energy + False": {
+        "conversion_rate": 0.1551,
+        "combined_lift": -0.3096,
+        "industry_lift": -0.0894,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.3394,
+        "synergy": 0.0298,
+        "n": 1077,
+        "converted": 167,
+        "reliable": true
+      },
+      "Energy + True": {
+        "conversion_rate": 0.3447,
+        "combined_lift": 0.5349,
+        "industry_lift": -0.0894,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.5993,
+        "synergy": -0.0644,
+        "n": 380,
+        "converted": 131,
+        "reliable": true
+      },
+      "Tech + False": {
+        "conversion_rate": 0.1804,
+        "combined_lift": -0.1969,
+        "industry_lift": 0.0419,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.2081,
+        "synergy": 0.0112,
+        "n": 1774,
+        "converted": 320,
+        "reliable": true
+      },
+      "Tech + True": {
+        "conversion_rate": 0.3877,
+        "combined_lift": 0.7263,
+        "industry_lift": 0.0419,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.7306,
+        "synergy": -0.0043,
+        "n": 619,
+        "converted": 240,
+        "reliable": true
+      },
+      "Government + False": {
+        "conversion_rate": 0.1465,
+        "combined_lift": -0.3478,
+        "industry_lift": -0.1259,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.3759,
+        "synergy": 0.0281,
+        "n": 355,
+        "converted": 52,
+        "reliable": true
+      },
+      "Government + True": {
+        "conversion_rate": 0.3284,
+        "combined_lift": 0.462,
+        "industry_lift": -0.1259,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.5628,
+        "synergy": -0.1008,
+        "n": 134,
+        "converted": 44,
+        "reliable": true
+      },
+      "Financial Services + False": {
+        "conversion_rate": 0.1939,
+        "combined_lift": -0.1368,
+        "industry_lift": 0.144,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.106,
+        "synergy": -0.0308,
+        "n": 2027,
+        "converted": 393,
+        "reliable": true
+      },
+      "Financial Services + True": {
+        "conversion_rate": 0.4211,
+        "combined_lift": 0.8747,
+        "industry_lift": 0.144,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.8327,
+        "synergy": 0.042,
+        "n": 779,
+        "converted": 328,
+        "reliable": true
+      },
+      "Manufacturing + False": {
+        "conversion_rate": 0.1379,
+        "combined_lift": -0.3859,
+        "industry_lift": -0.106,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.356,
+        "synergy": -0.0299,
+        "n": 551,
+        "converted": 76,
+        "reliable": true
+      },
+      "Manufacturing + True": {
+        "conversion_rate": 0.3649,
+        "combined_lift": 0.6248,
+        "industry_lift": -0.106,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.5827,
+        "synergy": 0.0421,
+        "n": 211,
+        "converted": 77,
+        "reliable": true
+      },
+      "Retail + False": {
+        "conversion_rate": 0.1195,
+        "combined_lift": -0.4678,
+        "industry_lift": -0.249,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.499,
+        "synergy": 0.0312,
+        "n": 502,
+        "converted": 60,
+        "reliable": true
+      },
+      "Retail + True": {
+        "conversion_rate": 0.321,
+        "combined_lift": 0.4292,
+        "industry_lift": -0.249,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.4397,
+        "synergy": -0.0105,
+        "n": 162,
+        "converted": 52,
+        "reliable": true
+      }
+    },
+    "company_size\u00d7budget_range": {
+      "501-1000 + $250K - $500K": {
+        "conversion_rate": 0.3014,
+        "combined_lift": 0.3418,
+        "company_size_lift": -0.0665,
+        "budget_range_lift": 0.2368,
+        "expected_lift": 0.1703,
+        "synergy": 0.1715,
+        "n": 73,
+        "converted": 22,
+        "reliable": true
+      },
+      "501-1000 + Unknown": {
+        "conversion_rate": 0.1997,
+        "combined_lift": -0.111,
+        "company_size_lift": -0.0665,
+        "budget_range_lift": -0.0639,
+        "expected_lift": -0.1304,
+        "synergy": 0.0194,
+        "n": 616,
+        "converted": 123,
+        "reliable": true
+      },
+      "501-1000 + $500K+": {
+        "conversion_rate": 0.1667,
+        "combined_lift": -0.2579,
+        "company_size_lift": -0.0665,
+        "budget_range_lift": 0.5168,
+        "expected_lift": 0.4503,
+        "synergy": -0.7082,
+        "n": 24,
+        "converted": 4,
+        "reliable": false
+      },
+      "501-1000 + $50K - $100K": {
+        "conversion_rate": 0.2059,
+        "combined_lift": -0.0833,
+        "company_size_lift": -0.0665,
+        "budget_range_lift": 0.2766,
+        "expected_lift": 0.2101,
+        "synergy": -0.2934,
+        "n": 34,
+        "converted": 7,
+        "reliable": false
+      },
+      "501-1000 + $100K - $250K": {
+        "conversion_rate": 0.1863,
+        "combined_lift": -0.1706,
+        "company_size_lift": -0.0665,
+        "budget_range_lift": -0.0781,
+        "expected_lift": -0.1446,
+        "synergy": -0.026,
+        "n": 102,
+        "converted": 19,
+        "reliable": true
+      },
+      "501-1000 + $25K - $50K": {
+        "conversion_rate": 0.1176,
+        "combined_lift": -0.4762,
+        "company_size_lift": -0.0665,
+        "budget_range_lift": -0.2159,
+        "expected_lift": -0.2824,
+        "synergy": -0.1938,
+        "n": 17,
+        "converted": 2,
+        "reliable": false
+      },
+      "10000+ + Unknown": {
+        "conversion_rate": 0.2483,
+        "combined_lift": 0.1054,
+        "company_size_lift": 0.2938,
+        "budget_range_lift": -0.0639,
+        "expected_lift": 0.2299,
+        "synergy": -0.1245,
+        "n": 435,
+        "converted": 108,
+        "reliable": true
+      },
+      "10000+ + $500K+": {
+        "conversion_rate": 0.4235,
+        "combined_lift": 0.8857,
+        "company_size_lift": 0.2938,
+        "budget_range_lift": 0.5168,
+        "expected_lift": 0.8106,
+        "synergy": 0.0751,
+        "n": 170,
+        "converted": 72,
+        "reliable": true
+      },
+      "5001-10000 + Unknown": {
+        "conversion_rate": 0.25,
+        "combined_lift": 0.1131,
+        "company_size_lift": 0.1949,
+        "budget_range_lift": -0.0639,
+        "expected_lift": 0.131,
+        "synergy": -0.0179,
+        "n": 580,
+        "converted": 145,
+        "reliable": true
+      },
+      "5001-10000 + $500K+": {
+        "conversion_rate": 0.3578,
+        "combined_lift": 0.5932,
+        "company_size_lift": 0.1949,
+        "budget_range_lift": 0.5168,
+        "expected_lift": 0.7117,
+        "synergy": -0.1185,
+        "n": 204,
+        "converted": 73,
+        "reliable": true
+      },
+      "1001-5000 + $250K - $500K": {
+        "conversion_rate": 0.2833,
+        "combined_lift": 0.2615,
+        "company_size_lift": 0.1018,
+        "budget_range_lift": 0.2368,
+        "expected_lift": 0.3386,
+        "synergy": -0.0771,
+        "n": 60,
+        "converted": 17,
+        "reliable": true
+      },
+      "1001-5000 + Unknown": {
+        "conversion_rate": 0.2592,
+        "combined_lift": 0.1539,
+        "company_size_lift": 0.1018,
+        "budget_range_lift": -0.0639,
+        "expected_lift": 0.0379,
+        "synergy": 0.116,
+        "n": 818,
+        "converted": 212,
+        "reliable": true
+      },
+      "1001-5000 + $500K+": {
+        "conversion_rate": 0.2927,
+        "combined_lift": 0.3031,
+        "company_size_lift": 0.1018,
+        "budget_range_lift": 0.5168,
+        "expected_lift": 0.6186,
+        "synergy": -0.3155,
+        "n": 246,
+        "converted": 72,
+        "reliable": true
+      },
+      "1001-5000 + $100K - $250K": {
+        "conversion_rate": 0.0741,
+        "combined_lift": -0.6702,
+        "company_size_lift": 0.1018,
+        "budget_range_lift": -0.0781,
+        "expected_lift": 0.0237,
+        "synergy": -0.6939,
+        "n": 27,
+        "converted": 2,
+        "reliable": false
+      },
+      "201-500 + $250K - $500K": {
+        "conversion_rate": 0.2143,
+        "combined_lift": -0.0459,
+        "company_size_lift": -0.0225,
+        "budget_range_lift": 0.2368,
+        "expected_lift": 0.2143,
+        "synergy": -0.2602,
+        "n": 14,
+        "converted": 3,
+        "reliable": false
+      },
+      "201-500 + Unknown": {
+        "conversion_rate": 0.2112,
+        "combined_lift": -0.0596,
+        "company_size_lift": -0.0225,
+        "budget_range_lift": -0.0639,
+        "expected_lift": -0.0864,
+        "synergy": 0.0268,
+        "n": 606,
+        "converted": 128,
+        "reliable": true
+      },
+      "201-500 + $10K - $25K": {
+        "conversion_rate": 0.32,
+        "combined_lift": 0.4248,
+        "company_size_lift": -0.0225,
+        "budget_range_lift": 0.0155,
+        "expected_lift": -0.007,
+        "synergy": 0.4318,
+        "n": 25,
+        "converted": 8,
+        "reliable": false
+      },
+      "201-500 + $50K - $100K": {
+        "conversion_rate": 0.3014,
+        "combined_lift": 0.3418,
+        "company_size_lift": -0.0225,
+        "budget_range_lift": 0.2766,
+        "expected_lift": 0.2541,
+        "synergy": 0.0877,
+        "n": 73,
+        "converted": 22,
+        "reliable": true
+      },
+      "201-500 + $100K - $250K": {
+        "conversion_rate": 0.2299,
+        "combined_lift": 0.0235,
+        "company_size_lift": -0.0225,
+        "budget_range_lift": -0.0781,
+        "expected_lift": -0.1006,
+        "synergy": 0.1241,
+        "n": 87,
+        "converted": 20,
+        "reliable": true
+      },
+      "201-500 + $25K - $50K": {
+        "conversion_rate": 0.1667,
+        "combined_lift": -0.2579,
+        "company_size_lift": -0.0225,
+        "budget_range_lift": -0.2159,
+        "expected_lift": -0.2384,
+        "synergy": -0.0195,
+        "n": 48,
+        "converted": 8,
+        "reliable": false
+      },
+      "1-50 + Unknown": {
+        "conversion_rate": 0.1361,
+        "combined_lift": -0.3939,
+        "company_size_lift": -0.296,
+        "budget_range_lift": -0.0639,
+        "expected_lift": -0.3599,
+        "synergy": -0.034,
+        "n": 404,
+        "converted": 55,
+        "reliable": true
+      },
+      "1-50 + $10K - $25K": {
+        "conversion_rate": 0.0909,
+        "combined_lift": -0.5952,
+        "company_size_lift": -0.296,
+        "budget_range_lift": 0.0155,
+        "expected_lift": -0.2805,
+        "synergy": -0.3147,
+        "n": 22,
+        "converted": 2,
+        "reliable": false
+      },
+      "1-50 + < $10K": {
+        "conversion_rate": 0.1818,
+        "combined_lift": -0.1905,
+        "company_size_lift": -0.296,
+        "budget_range_lift": -0.315,
+        "expected_lift": -0.611,
+        "synergy": 0.4205,
+        "n": 132,
+        "converted": 24,
+        "reliable": true
+      },
+      "51-200 + Unknown": {
+        "conversion_rate": 0.1461,
+        "combined_lift": -0.3493,
+        "company_size_lift": -0.2092,
+        "budget_range_lift": -0.0639,
+        "expected_lift": -0.2731,
+        "synergy": -0.0762,
+        "n": 609,
+        "converted": 89,
+        "reliable": true
+      },
+      "51-200 + $10K - $25K": {
+        "conversion_rate": 0.2364,
+        "combined_lift": 0.0524,
+        "company_size_lift": -0.2092,
+        "budget_range_lift": 0.0155,
+        "expected_lift": -0.1937,
+        "synergy": 0.2461,
+        "n": 110,
+        "converted": 26,
+        "reliable": true
+      },
+      "51-200 + $50K - $100K": {
+        "conversion_rate": 0.4231,
+        "combined_lift": 0.8837,
+        "company_size_lift": -0.2092,
+        "budget_range_lift": 0.2766,
+        "expected_lift": 0.0674,
+        "synergy": 0.8163,
+        "n": 26,
+        "converted": 11,
+        "reliable": false
+      },
+      "51-200 + < $10K": {
+        "conversion_rate": 0.1132,
+        "combined_lift": -0.496,
+        "company_size_lift": -0.2092,
+        "budget_range_lift": -0.315,
+        "expected_lift": -0.5242,
+        "synergy": 0.0282,
+        "n": 53,
+        "converted": 6,
+        "reliable": true
+      },
+      "51-200 + $25K - $50K": {
+        "conversion_rate": 0.1609,
+        "combined_lift": -0.2835,
+        "company_size_lift": -0.2092,
+        "budget_range_lift": -0.2159,
+        "expected_lift": -0.4251,
+        "synergy": 0.1416,
+        "n": 87,
+        "converted": 14,
+        "reliable": true
+      }
+    },
+    "decision_timeline\u00d7demo_requested": {
+      "Next Year + False": {
+        "conversion_rate": 0.1081,
+        "combined_lift": -0.5188,
+        "decision_timeline_lift": -0.312,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.562,
+        "synergy": 0.0432,
+        "n": 1064,
+        "converted": 115,
+        "reliable": true
+      },
+      "Next Year + True": {
+        "conversion_rate": 0.3149,
+        "combined_lift": 0.4022,
+        "decision_timeline_lift": -0.312,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.3767,
+        "synergy": 0.0255,
+        "n": 308,
+        "converted": 97,
+        "reliable": true
+      },
+      "Next Quarter + False": {
+        "conversion_rate": 0.1875,
+        "combined_lift": -0.165,
+        "decision_timeline_lift": 0.0002,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.2498,
+        "synergy": 0.0848,
+        "n": 1477,
+        "converted": 277,
+        "reliable": true
+      },
+      "Next Quarter + True": {
+        "conversion_rate": 0.3374,
+        "combined_lift": 0.5024,
+        "decision_timeline_lift": 0.0002,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.6889,
+        "synergy": -0.1865,
+        "n": 486,
+        "converted": 164,
+        "reliable": true
+      },
+      "Just Researching + False": {
+        "conversion_rate": 0.1221,
+        "combined_lift": -0.4566,
+        "decision_timeline_lift": -0.3514,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.6014,
+        "synergy": 0.1448,
+        "n": 721,
+        "converted": 88,
+        "reliable": true
+      },
+      "Just Researching + True": {
+        "conversion_rate": 0.2344,
+        "combined_lift": 0.0435,
+        "decision_timeline_lift": -0.3514,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.3373,
+        "synergy": -0.2938,
+        "n": 192,
+        "converted": 45,
+        "reliable": true
+      },
+      "Unknown + False": {
+        "conversion_rate": 0.1178,
+        "combined_lift": -0.4756,
+        "decision_timeline_lift": -0.2764,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.5264,
+        "synergy": 0.0508,
+        "n": 467,
+        "converted": 55,
+        "reliable": true
+      },
+      "Unknown + True": {
+        "conversion_rate": 0.3162,
+        "combined_lift": 0.4077,
+        "decision_timeline_lift": -0.2764,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.4123,
+        "synergy": -0.0046,
+        "n": 136,
+        "converted": 43,
+        "reliable": true
+      },
+      "Immediate + False": {
+        "conversion_rate": 0.2635,
+        "combined_lift": 0.1732,
+        "decision_timeline_lift": 0.6212,
+        "demo_requested_lift": -0.25,
+        "expected_lift": 0.3712,
+        "synergy": -0.198,
+        "n": 630,
+        "converted": 166,
+        "reliable": true
+      },
+      "Immediate + True": {
+        "conversion_rate": 0.5604,
+        "combined_lift": 1.495,
+        "decision_timeline_lift": 0.6212,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 1.3099,
+        "synergy": 0.1851,
+        "n": 323,
+        "converted": 181,
+        "reliable": true
+      },
+      "This Quarter + False": {
+        "conversion_rate": 0.2005,
+        "combined_lift": -0.1072,
+        "decision_timeline_lift": 0.223,
+        "demo_requested_lift": -0.25,
+        "expected_lift": -0.027,
+        "synergy": -0.0802,
+        "n": 1521,
+        "converted": 305,
+        "reliable": true
+      },
+      "This Quarter + True": {
+        "conversion_rate": 0.4342,
+        "combined_lift": 0.9333,
+        "decision_timeline_lift": 0.223,
+        "demo_requested_lift": 0.6887,
+        "expected_lift": 0.9117,
+        "synergy": 0.0216,
+        "n": 707,
+        "converted": 307,
+        "reliable": true
+      }
+    }
+  },
+  "recency_decay": {
+    "0-7 days": {
+      "min_days": 0,
+      "max_days": 7,
+      "conversion_rate": 0.473,
+      "lift": 1.1058,
+      "n": 647,
+      "converted": 306,
+      "reliable": true
+    },
+    "8-14 days": {
+      "min_days": 8,
+      "max_days": 14,
+      "conversion_rate": 0.4897,
+      "lift": 1.1801,
+      "n": 580,
+      "converted": 284,
+      "reliable": true
+    },
+    "15-30 days": {
+      "min_days": 15,
+      "max_days": 30,
+      "conversion_rate": 0.4568,
+      "lift": 1.0338,
+      "n": 1296,
+      "converted": 592,
+      "reliable": true
+    },
+    "31-60 days": {
+      "min_days": 31,
+      "max_days": 60,
+      "conversion_rate": 0.3167,
+      "lift": 0.4099,
+      "n": 1819,
+      "converted": 576,
+      "reliable": true
+    },
+    "61-90 days": {
+      "min_days": 61,
+      "max_days": 90,
+      "conversion_rate": 0.1974,
+      "lift": -0.1212,
+      "n": 1368,
+      "converted": 270,
+      "reliable": true
+    },
+    "90+ days": {
+      "min_days": 91,
+      "max_days": 9999,
+      "conversion_rate": 0.0508,
+      "lift": -0.7737,
+      "n": 4290,
+      "converted": 218,
+      "reliable": true
+    }
+  },
+  "engagement_tiers": {
+    "Low": {
+      "percentile_min": 0.2,
+      "percentile_max": 0.4,
+      "conversion_rate": 0.1875,
+      "lift": -0.1651,
+      "n": 4053,
+      "converted": 760,
+      "reliable": true
+    },
+    "Medium": {
+      "percentile_min": 0.4,
+      "percentile_max": 0.6,
+      "conversion_rate": 0.2622,
+      "lift": 0.1674,
+      "n": 2788,
+      "converted": 731,
+      "reliable": true
+    },
+    "High": {
+      "percentile_min": 0.6,
+      "percentile_max": 0.8,
+      "conversion_rate": 0.2205,
+      "lift": -0.0183,
+      "n": 2254,
+      "converted": 497,
+      "reliable": true
+    },
+    "Very High": {
+      "percentile_min": 0.8,
+      "percentile_max": 1.0,
+      "conversion_rate": 0.2851,
+      "lift": 0.2693,
+      "n": 905,
+      "converted": 258,
+      "reliable": true
+    }
+  },
+  "top_segments": [
+    {
+      "dimension": "decision_timeline",
+      "value": "Immediate",
+      "conversion_rate": 0.3641,
+      "lift": 0.6212,
+      "n": 953
+    },
+    {
+      "dimension": "budget_range",
+      "value": "$500K+",
+      "conversion_rate": 0.3407,
+      "lift": 0.5168,
+      "n": 681
+    },
+    {
+      "dimension": "source",
+      "value": "Referral",
+      "conversion_rate": 0.3123,
+      "lift": 0.3906,
+      "n": 1492
+    },
+    {
+      "dimension": "company_size",
+      "value": "10000+",
+      "conversion_rate": 0.2906,
+      "lift": 0.2938,
+      "n": 967
+    },
+    {
+      "dimension": "budget_range",
+      "value": "$50K - $100K",
+      "conversion_rate": 0.2867,
+      "lift": 0.2766,
+      "n": 143
+    },
+    {
+      "dimension": "business_need",
+      "value": "Compliance/Regulatory",
+      "conversion_rate": 0.2834,
+      "lift": 0.262,
+      "n": 441
+    },
+    {
+      "dimension": "budget_range",
+      "value": "$250K - $500K",
+      "conversion_rate": 0.2778,
+      "lift": 0.2368,
+      "n": 162
+    },
+    {
+      "dimension": "decision_timeline",
+      "value": "This Quarter",
+      "conversion_rate": 0.2747,
+      "lift": 0.223,
+      "n": 2228
+    },
+    {
+      "dimension": "current_vendor",
+      "value": "Morningstar",
+      "conversion_rate": 0.2737,
+      "lift": 0.2188,
+      "n": 179
+    },
+    {
+      "dimension": "business_need",
+      "value": "ESG/Sustainability",
+      "conversion_rate": 0.2725,
+      "lift": 0.2132,
+      "n": 389
+    }
+  ],
+  "bottom_segments": [
+    {
+      "dimension": "source",
+      "value": "Content Syndication",
+      "conversion_rate": 0.1743,
+      "lift": -0.2241,
+      "n": 505
+    },
+    {
+      "dimension": "industry",
+      "value": "Retail",
+      "conversion_rate": 0.1687,
+      "lift": -0.249,
+      "n": 664
+    },
+    {
+      "dimension": "decision_timeline",
+      "value": "Unknown",
+      "conversion_rate": 0.1625,
+      "lift": -0.2764,
+      "n": 603
+    },
+    {
+      "dimension": "company_size",
+      "value": "1-50",
+      "conversion_rate": 0.1581,
+      "lift": -0.296,
+      "n": 936
+    },
+    {
+      "dimension": "content_downloaded",
+      "value": "Industry Report",
+      "conversion_rate": 0.1571,
+      "lift": -0.3005,
+      "n": 872
+    },
+    {
+      "dimension": "source",
+      "value": "Paid Ad",
+      "conversion_rate": 0.1549,
+      "lift": -0.3102,
+      "n": 1917
+    },
+    {
+      "dimension": "decision_timeline",
+      "value": "Next Year",
+      "conversion_rate": 0.1545,
+      "lift": -0.312,
+      "n": 1372
+    },
+    {
+      "dimension": "budget_range",
+      "value": "< $10K",
+      "conversion_rate": 0.1538,
+      "lift": -0.315,
+      "n": 195
+    },
+    {
+      "dimension": "decision_timeline",
+      "value": "Just Researching",
+      "conversion_rate": 0.1457,
+      "lift": -0.3514,
+      "n": 913
+    }
+  ],
+  "top_interactions": [
+    {
+      "pair": "source\u00d7decision_timeline",
+      "combination": "Partner + Just Researching",
+      "synergy": 0.45956073018699917,
+      "combined_lift": 0.2466607301869992,
+      "n": 75,
+      "reliable": true
+    },
+    {
+      "pair": "company_size\u00d7budget_range",
+      "combination": "1-50 + < $10K",
+      "synergy": 0.4205199546668825,
+      "combined_lift": -0.19048004533311746,
+      "n": 132,
+      "reliable": true
+    },
+    {
+      "pair": "source\u00d7decision_timeline",
+      "combination": "Referral + Unknown",
+      "synergy": 0.29477460464172595,
+      "combined_lift": 0.40897460464172597,
+      "n": 79,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Government + 201-500",
+      "synergy": 0.293292507314591,
+      "combined_lift": 0.14489250731459102,
+      "n": 70,
+      "reliable": true
+    },
+    {
+      "pair": "company_size\u00d7budget_range",
+      "combination": "51-200 + $10K - $25K",
+      "synergy": 0.2460759410669473,
+      "combined_lift": 0.05237594106694732,
+      "n": 110,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Healthcare + 201-500",
+      "synergy": 0.20304972180645803,
+      "combined_lift": 0.16834972180645802,
+      "n": 141,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Financial Services + 10000+",
+      "synergy": 0.19984956346403826,
+      "combined_lift": 0.6376495634640382,
+      "n": 261,
+      "reliable": true
+    },
+    {
+      "pair": "decision_timeline\u00d7demo_requested",
+      "combination": "Immediate + True",
+      "synergy": 0.18507558783554723,
+      "combined_lift": 1.494975587835547,
+      "n": 323,
+      "reliable": true
+    },
+    {
+      "pair": "source\u00d7decision_timeline",
+      "combination": "Website + Immediate",
+      "synergy": 0.17981365390323556,
+      "combined_lift": 0.7160136539032356,
+      "n": 96,
+      "reliable": true
+    },
+    {
+      "pair": "company_size\u00d7budget_range",
+      "combination": "501-1000 + $250K - $500K",
+      "synergy": 0.17150704814647655,
+      "combined_lift": 0.34180704814647656,
+      "n": 73,
+      "reliable": true
+    }
+  ],
+  "bottom_interactions": [
+    {
+      "pair": "decision_timeline\u00d7demo_requested",
+      "combination": "Immediate + False",
+      "synergy": -0.19803854188751768,
+      "combined_lift": 0.1731614581124823,
+      "n": 630,
+      "reliable": true
+    },
+    {
+      "pair": "source\u00d7decision_timeline",
+      "combination": "Event + Immediate",
+      "synergy": -0.2183023860081741,
+      "combined_lift": 0.3984976139918259,
+      "n": 156,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Manufacturing + 51-200",
+      "synergy": -0.23131891428382972,
+      "combined_lift": -0.5465189142838297,
+      "n": 108,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Government + 5001-10000",
+      "synergy": -0.28328945576449627,
+      "combined_lift": -0.21428945576449632,
+      "n": 68,
+      "reliable": true
+    },
+    {
+      "pair": "decision_timeline\u00d7demo_requested",
+      "combination": "Just Researching + True",
+      "synergy": -0.2937781834372218,
+      "combined_lift": 0.043521816562778204,
+      "n": 192,
+      "reliable": true
+    },
+    {
+      "pair": "company_size\u00d7budget_range",
+      "combination": "1001-5000 + $500K+",
+      "synergy": -0.31547031687770133,
+      "combined_lift": 0.3031296831222987,
+      "n": 246,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Healthcare + 501-1000",
+      "synergy": -0.32765203324428616,
+      "combined_lift": -0.40635203324428615,
+      "n": 135,
+      "reliable": true
+    },
+    {
+      "pair": "source\u00d7decision_timeline",
+      "combination": "Event + Unknown",
+      "synergy": -0.3391205090893295,
+      "combined_lift": -0.6199205090893295,
+      "n": 82,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Healthcare + 10000+",
+      "synergy": -0.37985625302929543,
+      "combined_lift": -0.09825625302929542,
+      "n": 79,
+      "reliable": true
+    },
+    {
+      "pair": "industry\u00d7company_size",
+      "combination": "Manufacturing + 10000+",
+      "synergy": -0.40668425426879756,
+      "combined_lift": -0.21888425426879754,
+      "n": 57,
+      "reliable": true
+    }
+  ]
+}
